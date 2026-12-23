@@ -282,7 +282,7 @@ Full Stack Developer focused on HTML, CSS, JavaScript, React, Node.js and MongoD
 
 GitHub: https://github.com/sjaseem_12
 Instagram: https://instagram.com/sjaseem_12
-Portfolio: https://your-portfolio-link.vercel.app
+Portfolio: https://my-portfolio-project-manager2.vercel.app/
 
 ---
 
