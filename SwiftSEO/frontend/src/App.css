@@ -1,0 +1,66 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial, sans-serif;background:#FFF8DC}
+.page{background:#FFF8DC;min-height:100vh;color:#111;overflow-x:hidden}
+
+/* TOP BAR */
+.topbar{background:#111;color:#FFD93D;text-align:center;padding:15px;font-weight:900;font-size:22px;letter-spacing:0.5px}
+
+/* NAVBAR */
+.navbar{max-width:1280px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 25px}
+.logo{font-size:17px;font-weight:900;display:flex;align-items:center;gap:7px}
+.logo-v{background:#111;color:#FFD93D;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:6px;font-size:16px}
+.menu{display:flex;gap:28px;font-size:15px;font-weight:600}
+.menu .active{text-decoration:underline;text-decoration-color:#FFD93D;text-decoration-thickness:3px;text-underline-offset:6px}
+.total-badge{background:#111;color:#FFD93D;padding:9px 16px;border-radius:12px;font-size:13px;font-weight:bold}
+
+/* HERO - YAHAN FIX SEO KA SIZE FIX HAI */
+.hero{max-width:1280px;margin:auto;padding:20px 25px 28px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:48px;line-height:1.4;margin:0;font-weight:900;letter-spacing:-0.5px}
+.hl{background:#FFD93D;padding:0 8px;border-radius:4px;display:inline-block;line-height:1.2;margin:3px 0}
+.hero-btns{display:flex;gap:12px;margin-top:20px}
+.btn-black{background:#111;color:#FFD93D;border:0;padding:11px 20px;border-radius:8px;font-weight:bold;cursor:pointer;font-size:15px}
+.btn-white{background:#FFF8DC;border:2px solid #111;padding:11px 20px;border-radius:8px;font-weight:bold;cursor:pointer;font-size:15px}
+.note{font-size:14px;color:#444;margin-top:14px}
+
+/* FORM */
+.form-card{background:white;padding:22px;border-radius:20px;box-shadow:0 16px 50px rgba(0,0,0,0.08);border:1px solid #eee}
+.label{font-size:15px;margin:0 0 6px}
+.form-card input{width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin-bottom:14px;font-size:15px;outline:none}
+.analyze-btn{width:100%;padding:14px;background:#111;color:#FFD93D;border:0;border-radius:8px;font-size:16px;font-weight:900;cursor:pointer}
+
+/* REPORT */
+.wrap{max-width:1280px;margin:auto;padding:0 25px 25px}
+.report{background:#111;color:white;padding:26px;border-radius:20px}
+.report-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.report-top h2{margin:0;font-size:23px;font-weight:900}
+.report-btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.report-btns button{background:#FFF8DC;color:#B89A00;border:0;padding:9px 13px;border-radius:7px;font-weight:bold;cursor:pointer;font-size:13px}
+.grade-btn{background:#FFD93D;color:#111;padding:9px 22px;border-radius:7px;font-weight:900;font-size:14px}
+.scores{display:flex;gap:14px;margin-top:18px}
+.score-yellow{flex:1;background:#FFD93D;color:#111;border-radius:12px;padding:12px 12px 12px;text-align:center}
+.score-label{font-size:13px;margin:0}
+.score-big{font-size:26px;font-weight:900;margin:2px 0 10px}
+.mini{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px}
+.mini span{background:#111;color:#FFD93D;padding:8px 4px;border-radius:7px;font-size:13px;font-weight:bold}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.box{border:1px solid rgba(255,217,61,0.3);border-radius:12px;padding:18px}
+.box h3{color:#FFD93D;margin:0;font-size:18px}
+.box ul{list-style:none;padding:0;margin:10px 0 0}
+.box li{font-size:14px;margin:8px 0}
+
+/* RECENT */
+.recent{background:white;border:2px solid #111;border-radius:14px;padding:18px;margin-top:14px}
+.recent-title{font-size:11px;font-weight:900;letter-spacing:1px;color:#999;margin:0}
+.recent-grid{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;margin-top:10px}
+.recent-item{background:#FFF8DC;padding:11px;border-radius:10px;cursor:pointer;font-size:12px}
+.recent-item p{font-size:11px;margin:5px 0 0}
+
+@media(max-width:800px){
+  .menu{display:none}
+  .hero{grid-template-columns:1fr}
+  .hero h1{font-size:38px}
+  .scores{flex-direction:column}
+  .two{grid-template-columns:1fr}
+  .recent-grid{grid-template-columns:1fr 1fr}
+  .mini{grid-template-columns:1fr 1fr}
+}
