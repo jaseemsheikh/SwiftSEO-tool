@@ -280,7 +280,7 @@ Released under the MIT License. You are free to use, modify and share this proje
 Sheikh Jaseem
 Full Stack Developer focused on HTML, CSS, JavaScript, React, Node.js and MongoDB.
 
-GitHub: https://github.com/sjaseem_12
+GitHub: https://github.com/jaseemsheikh
 Instagram: https://instagram.com/sjaseem_12
 Portfolio: https://my-portfolio-project-manager2.vercel.app/
 
